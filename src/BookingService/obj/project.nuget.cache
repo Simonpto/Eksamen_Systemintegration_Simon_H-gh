@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "sWUr2p0Xpw8=",
+  "success": true,
+  "projectFilePath": "/Users/simonpto/Downloads/MarathonAcl/src/BookingService/BookingService.csproj",
+  "expectedPackageFiles": [
+    "/Users/simonpto/.nuget/packages/microsoft.netcore.app.ref/8.0.24/microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "/Users/simonpto/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.24/microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512",
+    "/Users/simonpto/.nuget/packages/microsoft.netcore.app.host.osx-x64/8.0.24/microsoft.netcore.app.host.osx-x64.8.0.24.nupkg.sha512"
+  ],
+  "logs": []
+}
